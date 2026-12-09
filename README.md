@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `lockstep` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # lockstep
 
 **Secrets compared in constant time — a byte-at-a-time timing attack proven blocked both ways in CI.**
